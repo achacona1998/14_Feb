@@ -15,28 +15,28 @@ export default function Rose({ name }) {
         animate={{ opacity: 1, y: 0, rotateX: 0 }}
         transition={{ duration: 1, ease: "easeOut" }}
         style={{ perspective: 1000 }}
-        className="z-10 w-full max-w-md">
-        <div className="relative bg-white/10 backdrop-blur-xl border border-white/20 p-8 rounded-3xl shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] overflow-hidden">
+        className="z-10 w-full max-w-md md:max-w-xl">
+        <div className="relative bg-white/10 backdrop-blur-xl border border-white/20 p-6 md:p-8 rounded-3xl shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] overflow-hidden">
           <div className="absolute inset-0 bg-linear-to-tr from-white/10 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
-          <div className="relative w-88 h-88 mx-auto">
+          <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-88 md:h-88 mx-auto">
             <motion.div
               initial={{ height: 0 }}
               animate={{ height: 260 }}
               transition={{ duration: 1.2, ease: "easeOut" }}
-              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3 bg-linear-to-b from-green-500 to-green-700 rounded-full shadow-inner"
+              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-2 md:w-3 bg-linear-to-b from-green-500 to-green-700 rounded-full shadow-inner"
             />
             <motion.div
               initial={{ scale: 0, rotate: -40, opacity: 0 }}
               animate={{ scale: 1, rotate: -25, opacity: 1 }}
               transition={{ delay: 0.8, duration: 0.8 }}
-              className="absolute bottom-20 left-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute bottom-16 md:bottom-20 left-[12%] sm:left-[14%] md:left-[calc(50%-4rem)] w-20 h-10 sm:w-22 sm:h-11 md:w-24 md:h-12 bg-green-500 rounded-[50%] shadow-md"
               style={{ transformOrigin: "right center" }}
             />
             <motion.div
               initial={{ scale: 0, rotate: 40, opacity: 0 }}
               animate={{ scale: 1, rotate: 25, opacity: 1 }}
               transition={{ delay: 0.9, duration: 0.8 }}
-              className="absolute bottom-20 right-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute bottom-16 md:bottom-20 right-[12%] sm:right-[14%] md:right-[calc(50%-4rem)] w-20 h-10 sm:w-22 sm:h-11 md:w-24 md:h-12 bg-green-500 rounded-[50%] shadow-md"
               style={{ transformOrigin: "left center" }}
             />
             <motion.div
@@ -56,7 +56,7 @@ export default function Rose({ name }) {
                   type: "spring",
                   stiffness: 70,
                 }}
-                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-24 h-32 bg-linear-to-t from-rose-700 to-rose-500 rounded-[50%] shadow-lg border border-rose-700/30"
+                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-20 h-28 sm:w-22 sm:h-30 md:w-24 md:h-32 bg-linear-to-t from-rose-700 to-rose-500 rounded-[50%] shadow-lg border border-rose-700/30"
                 style={{ transformOrigin: "bottom center" }}
               />
             ))}
@@ -71,7 +71,7 @@ export default function Rose({ name }) {
                   type: "spring",
                   stiffness: 80,
                 }}
-                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-22 h-28 bg-linear-to-t from-rose-600 to-rose-400 rounded-[50%] shadow-md border border-rose-600/20"
+                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-18 h-24 sm:w-20 sm:h-26 md:w-22 md:h-28 bg-linear-to-t from-rose-600 to-rose-400 rounded-[50%] shadow-md border border-rose-600/20"
                 style={{ transformOrigin: "bottom center" }}
               />
             ))}
@@ -86,7 +86,7 @@ export default function Rose({ name }) {
                   type: "spring",
                   stiffness: 90,
                 }}
-                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-20 h-26 bg-linear-to-t from-rose-500 to-rose-300 rounded-[50%] shadow-sm border border-rose-500/20"
+                className="absolute left-1/2 bottom-1/2 -translate-x-1/2 w-16 h-22 sm:w-18 sm:h-24 md:w-20 md:h-26 bg-linear-to-t from-rose-500 to-rose-300 rounded-[50%] shadow-sm border border-rose-500/20"
                 style={{ transformOrigin: "bottom center" }}
               />
             ))}
@@ -94,8 +94,8 @@ export default function Rose({ name }) {
               initial={{ scale: 0, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 2.2, duration: 0.8, type: "spring" }}
-              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm px-6 py-3 rounded-full shadow-xl border border-pink-200">
-              <h1 className="text-2xl font-bold text-transparent bg-clip-text bg-linear-to-r from-pink-600 to-rose-600">
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm px-4 py-2 sm:px-6 sm:py-3 rounded-full shadow-xl border border-pink-200">
+              <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-linear-to-r from-pink-600 to-rose-600">
                 {name}
               </h1>
             </motion.div>
