@@ -20,23 +20,28 @@ export default function Rose({ name }) {
           <div className="absolute inset-0 bg-linear-to-tr from-white/10 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
           <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-88 md:h-88 mx-auto">
             <motion.div
-              initial={{ height: 0 }}
-              animate={{ height: 260 }}
-              transition={{ duration: 1.2, ease: "easeOut" }}
-              className="absolute bottom-0 left-1/2 -translate-x-1/2 w-2 md:w-3 bg-linear-to-b from-green-500 to-green-700 rounded-full shadow-inner"
+              initial={{ height: 0, rotate: 0 }}
+              animate={{ height: 260, rotate: [0, -1.5, 0, 1.5, 0] }}
+              transition={{
+                duration: 1.2,
+                ease: "easeOut",
+                rotate: { duration: 6, repeat: Infinity },
+              }}
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 w-2 md:w-3 bg-linear-to-b from-green-600 to-green-700 rounded-full shadow-inner origin-top"
             />
+            <div className="absolute top-[50%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full bg-green-600/80" />
             <motion.div
               initial={{ scale: 0, rotate: -40, opacity: 0 }}
               animate={{ scale: 1, rotate: -25, opacity: 1 }}
               transition={{ delay: 0.8, duration: 0.8 }}
-              className="absolute bottom-16 md:bottom-20 left-[12%] sm:left-[14%] md:left-[calc(50%-4rem)] w-20 h-10 sm:w-22 sm:h-11 md:w-24 md:h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute top-[64%] sm:top-[62%] md:top-[60%] left-[calc(50%-3.5rem)] sm:left-[calc(50%-4rem)] md:left-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
               style={{ transformOrigin: "right center" }}
             />
             <motion.div
               initial={{ scale: 0, rotate: 40, opacity: 0 }}
               animate={{ scale: 1, rotate: 25, opacity: 1 }}
               transition={{ delay: 0.9, duration: 0.8 }}
-              className="absolute bottom-16 md:bottom-20 right-[12%] sm:right-[14%] md:right-[calc(50%-4rem)] w-20 h-10 sm:w-22 sm:h-11 md:w-24 md:h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute top-[64%] sm:top-[62%] md:top-[60%] right-[calc(50%-3.5rem)] sm:right-[calc(50%-4rem)] md:right-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
               style={{ transformOrigin: "left center" }}
             />
             <motion.div
