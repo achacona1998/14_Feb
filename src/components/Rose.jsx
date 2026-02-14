@@ -18,30 +18,25 @@ export default function Rose({ name }) {
         className="z-10 w-full max-w-md md:max-w-xl">
         <div className="relative bg-white/10 backdrop-blur-xl border border-white/20 p-6 md:p-8 rounded-3xl shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] overflow-hidden">
           <div className="absolute inset-0 bg-linear-to-tr from-white/10 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
-          <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-88 md:h-88 mx-auto">
+          <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-88 md:h-88 mx-auto z-10">
             <motion.div
-              initial={{ height: 0, rotate: 0 }}
-              animate={{ height: 260, rotate: [0, -1.5, 0, 1.5, 0] }}
-              transition={{
-                duration: 1.2,
-                ease: "easeOut",
-                rotate: { duration: 6, repeat: Infinity },
-              }}
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 w-2 md:w-3 bg-linear-to-b from-green-600 to-green-700 rounded-full shadow-inner origin-top"
+              initial={{ height: 260, rotate: 0 }}
+              animate={{ height: 260, rotate: 0 }}
+              transition={{ duration: 0 }}
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 w-2 md:w-3 bg-linear-to-b from-green-600 to-green-700 rounded-full shadow-inner origin-top z-0"
             />
-            <div className="absolute top-[50%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 rounded-full bg-green-600/80" />
             <motion.div
               initial={{ scale: 0, rotate: -40, opacity: 0 }}
               animate={{ scale: 1, rotate: -25, opacity: 1 }}
               transition={{ delay: 0.8, duration: 0.8 }}
-              className="absolute top-[64%] sm:top-[62%] md:top-[60%] left-[calc(50%-3.5rem)] sm:left-[calc(50%-4rem)] md:left-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute top-[64%] sm:top-[62%] md:top-[60%] left-[calc(50%-3.5rem)] sm:left-[calc(50%-4rem)] md:left-[calc(50%-4rem)] w-24 h-12 bg-linear-to-r from-green-500 to-green-700 rounded-[50%] shadow-md border border-green-700/20 z-10"
               style={{ transformOrigin: "right center" }}
             />
             <motion.div
               initial={{ scale: 0, rotate: 40, opacity: 0 }}
               animate={{ scale: 1, rotate: 25, opacity: 1 }}
               transition={{ delay: 0.9, duration: 0.8 }}
-              className="absolute top-[64%] sm:top-[62%] md:top-[60%] right-[calc(50%-3.5rem)] sm:right-[calc(50%-4rem)] md:right-[calc(50%-4rem)] w-24 h-12 bg-green-500 rounded-[50%] shadow-md"
+              className="absolute top-[64%] sm:top-[62%] md:top-[60%] right-[calc(50%-3.5rem)] sm:right-[calc(50%-4rem)] md:right-[calc(50%-4rem)] w-24 h-12 bg-linear-to-r from-green-500 to-green-700 rounded-[50%] shadow-md border border-green-700/20 z-10"
               style={{ transformOrigin: "left center" }}
             />
             <motion.div
@@ -99,12 +94,25 @@ export default function Rose({ name }) {
               initial={{ scale: 0, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ delay: 2.2, duration: 0.8, type: "spring" }}
-              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm px-4 py-2 sm:px-6 sm:py-3 rounded-full shadow-xl border border-pink-200">
-              <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-linear-to-r from-pink-600 to-rose-600">
+              className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 bg-white/90 backdrop-blur-sm px-4 py-2 sm:px-6 sm:py-3 rounded-full shadow-xl border border-pink-200 z-20">
+              <h1
+                className="text-xl sm:text-2xl md:text-3xl font-bold text-transparent bg-clip-text bg-linear-to-r from-pink-600 to-rose-600 p-2 "
+                style={{ fontFamily: "'Great Vibes', cursive" }}>
                 {name}
               </h1>
             </motion.div>
           </div>
+          <motion.p
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 2.6, duration: 0.8 }}
+            className="relative mt-6 text-center text-pink-200 uppercase text-2xl sm:text-3xl font-semibold z-20 mx-auto px-5 py-2 rounded-full bg-[radial-gradient(ellipse_at_center,var(--tw-gradient-stops))] from-gray-900 via-purple-900 to-black backdrop-blur-sm shadow-xl border border-pink-200"
+            style={{
+              fontFamily: '"Segoe UI", Arial, Helvetica, sans-serif',
+              textShadow: "0 0 6px rgba(236, 72, 153, 0.45)",
+            }}>
+            Feliz San Valentín
+          </motion.p>
         </div>
       </motion.div>
     </div>
